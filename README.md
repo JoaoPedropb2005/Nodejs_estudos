@@ -21,7 +21,7 @@ Esta aplicação implementa um CRUD (Create, Read, Update, Delete) completo para
 
 1. Clone ou navegue até o repositório:
 ```bash
-cd Nodejs_estudos
+cd Nodejs_CRUD
 ```
 
 2. Instale as dependências:
